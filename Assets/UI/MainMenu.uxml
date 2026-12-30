@@ -1,0 +1,14 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/MainMenu.uss?fileID=7433441132597879392&amp;guid=b04e213bedfc40b40bb6dcca885ae976&amp;type=3#MainMenu"/>
+    <ui:VisualElement name="MainContainer" class="main-container" style="flex-grow: 1; flex-direction: column; flex-wrap: nowrap; align-items: center; justify-content: center; align-content: flex-start; background-image: url(&quot;project://database/Assets/UI/Images/noot%20noot.jpg?fileID=2800000&amp;guid=ba277c672811b7a468ea93e3ea12c06c&amp;type=3#noot noot&quot;); -unity-background-scale-mode: scale-and-crop; background-size: 100% 100%; align-self: auto;">
+        <ui:VisualElement name="BackgroundOverlay" class="background-overlay" style="flex-grow: 1; position: absolute; top: 0; left: 0; right: 0; bottom: 0;"/>
+        <ui:VisualElement name="MenuGroup" style="flex-grow: 0; align-items: center; width: 300px; justify-content: space-around; align-self: center; align-content: stretch; margin-bottom: 0; margin-top: 0; background-color: rgba(37, 43, 54, 0.8); -unity-background-scale-mode: stretch-to-fill; padding-top: 10px; padding-bottom: 10px;">
+            <ui:Label text="Main Menu" name="MainMenu" class="menu-title" style="-unity-text-align: middle-center; white-space: nowrap; text-overflow: clip;"/>
+            <ui:VisualElement name="MenuButtons" style="flex-grow: 1; align-items: center; justify-content: center; width: auto; height: auto; bottom: auto;">
+                <ui:Button text="PLAY" name="PlayButton" class="menu-button" style="width: 240px; height: 48px; margin-bottom: 12px;"/>
+                <ui:Button text="Settings" name="SettingButton" class="menu-button" style="width: 240px; height: 48px; margin-bottom: 12px;"/>
+                <ui:Button text="Quit" name="QuitButton" class="menu-button" style="width: 240px; height: 48px; margin-bottom: 0;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
